@@ -1142,3 +1142,58 @@ a { text-decoration: none; color: inherit; transition: var(--transition); }
         font-size: 0.8rem;
     }
 }
+/* LEGAL PAGES STYLES */
+.pages {
+    padding: 150px 0 100px; /* Большой отступ сверху из-за фиксированного хедера */
+    min-height: 80vh;
+    line-height: 1.8;
+}
+
+.pages h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 40px;
+    color: var(--text);
+    border-left: 6px solid var(--primary);
+    padding-left: 20px;
+}
+
+.pages h2 {
+    font-size: 1.75rem;
+    margin: 40px 0 20px;
+    color: var(--primary);
+}
+
+.pages p {
+    margin-bottom: 20px;
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+.pages ul {
+    margin-bottom: 30px;
+    padding-left: 20px;
+}
+
+.pages li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    color: var(--text-light);
+}
+
+.pages li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 8px;
+    height: 8px;
+    background: var(--primary);
+    border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+    .pages { padding-top: 100px; }
+    .pages h1 { font-size: 1.8rem; }
+    .pages h2 { font-size: 1.4rem; }
+}
